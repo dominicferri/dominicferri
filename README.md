@@ -1,35 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dominicferri/dominicferri/main/assets/banner.svg" width="100%" alt="Hi, I'm Dom. AI engineering: agent tooling, MCP servers and model review, mostly in Rust">
-</p>
-
-<p align="center">
-  AI engineering · Agent tooling and MCP servers in Rust · Support and systems administration · Open to remote work (US)
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/dominic-f-/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Remote%20(US)-open%20to%20work-2EA043?style=for-the-badge" alt="Open to remote work in the US">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-170k%2B%20lines-F4BD47?style=flat-square&logo=rust&logoColor=white&labelColor=000000" alt="170,000+ lines of Rust">
-  <img src="https://img.shields.io/badge/tests-2%2C600%2B%20functions-F4BD47?style=flat-square&labelColor=000000" alt="2,600+ test functions">
-  <img src="https://img.shields.io/badge/models-16%20from%206%20providers-C00027?style=flat-square&labelColor=000000" alt="16 models from 6 providers">
-  <img src="https://img.shields.io/badge/repositories-170%2B%20mostly%20private-C00027?style=flat-square&labelColor=000000" alt="170+ repositories, most of them private">
-</p>
-
-## What I build
-
-I work in support and systems administration, and most of what I build now is the tooling around AI coding agents. I write the rules the agents work under and the MCP servers that give them a few bounded tools. I also build the checks that prove a result on the real system before I accept it. An agent will call a job finished when it only looks finished, and I found that out more than once.
-
-- **MCP servers and agent tools.** Small Rust servers that give an agent a short list of tools. Each tool has a limit on what it can read, write and run.
-- **Review by many models.** One prompt goes to 16 models from 6 providers at the same time. A finding counts only after an agent opens the file and reads the line it cites. In August 2026 an agent checked one flagship model's confident findings that way, and about half of them were wrong.
-- **Guardrails outside the model.** A rule in a file can be ignored, so hooks run before a tool call. A shell command that deletes files opens a dialog first, a guard refuses a force push, and API keys stay in an encrypted vault.
-- **Tests an agent can read.** A headless terminal captures what a program drew as an image, as text and as data. An agent can then check an interface without taking over my screen.
-- **Local models.** Speech to text on whisper.cpp, image generation on MLX and a document index on LanceDB, all on an Apple Silicon Mac.
-
-This is UI-Test-Mac, one of the private projects listed further down, testing the calculator bc. It runs bc on a terminal that no window shows, types 6*7 and waits until 42 is on the screen. Then it quits and prints what the screen held at the end, so the result can be read as text.
-
 <p align="center"><img src="https://raw.githubusercontent.com/dominicferri/dominicferri/main/assets/demo.gif" alt="Terminal demo: UI-Test-Mac runs the calculator bc on a hidden terminal, types 6*7, waits for 42 and reports PASS with the final screen." width="720"></p>
 
 ## How a change gets accepted
