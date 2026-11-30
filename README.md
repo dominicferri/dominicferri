@@ -50,7 +50,7 @@ The first three rows below are my work on a teaching cyber range.
 ### How an agent is kept in bounds
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Agent asks to run a command"] --> H{"A hook reads it first"}
   H -->|"Deletes files"| D["A dialog asks me"]
   H -->|"Force push"| X["Refused"]
