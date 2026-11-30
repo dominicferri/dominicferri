@@ -35,6 +35,7 @@ These repositories are private, so the tables have no links.
 | IP Intel | Checks an address against 14 threat-intelligence sources and gives one verdict. A source that fails is never counted as clean | Rust |
 | MetaScope | File metadata and forensic inspection in a terminal UI and a native app. Everything stays on the machine | Rust |
 | nab | Wi-Fi and home network diagnostics in a terminal UI | Rust |
+| Red-ARTEX | A penetration-testing platform. Agents plan the work and run the tools, under an operator's allow and deny lists. It runs inside a lab that can reach only the hosts I let out. A finding counts as verified only when the proof is in the response. Built on the open-source ARTEX | Go, Next.js, PostgreSQL |
 
 The first three rows below are my work on a teaching cyber range.
 
@@ -71,6 +72,7 @@ These repositories are private too, so the table has no links.
 |---|---|---|
 | Agent Wrangler | Desktop app that runs several coding agents at once, each in its own folder. Every permission request lands in one inbox, and each agent can get a token or dollar budget | TypeScript, Claude Agent SDK, Codex CLI |
 | orange-mcp | MCP server that gives agents seven bounded analytics tools with provenance files. A Rust server owns the protocol and the limits, and a short-lived Python worker does the statistics | Rust, Python, Orange |
+| Nucifraga | Shared memory MCP server for coding agents. Several agents read and write one store, so what one agent learns carries to the next and across sessions | Rust |
 | Multi-model broadcast | Sends one prompt to 16 models from 6 providers in parallel, each with its own timeout. The answers land side by side in one file | Shell |
 | UI-Test-Mac | Runs a program on a terminal that no window shows and sends it a script of steps. It captures the screen as an image, as text and as data | Rust |
 | token-vault | GPG vault for API keys that unlocks with Touch ID or the Mac password. When an agent needs a key and the vault is locked, I get the unlock popup | Rust, shell, GPG |
