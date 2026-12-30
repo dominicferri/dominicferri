@@ -11,7 +11,7 @@ My day job is support and systems administration. These tools came out of that w
 | [mactriage](https://github.com/dominicferri/mactriage) | A read-only command-line tool for Mac support work. It reads the crash reports, panic records, unified log and live state that macOS already keeps, then gives one list of problems sorted by severity, with a next step for each | Rust |
 | [JamfSecurityAudit](https://github.com/dominicferri/JamfSecurityAudit) | Checks one Mac for 30 common security gaps in Jamf-managed Macs. It changes nothing and writes a private HTML report | JavaScript for Automation |
 | [office-license-removal](https://github.com/dominicferri/office-license-removal) | A Rust replacement for the postinstall script in Microsoft's Office for Mac License Removal Tool 2.7. It runs as a native app, as a terminal UI or from the command line | Rust |
-| [MacCleanUp](https://github.com/dominicferri/MacCleanUp) | A native cleanup app for Macs with Apple silicon. It shows where the space on the startup disk goes. It finds caches, leftover installers, large old files and build folders, and moves only what you review to the Trash | Rust |
+| [Dasypus](https://github.com/dominicferri/Dasypus) | A native cleanup app for Macs with Apple silicon. It shows where the space on the startup disk goes. It finds caches, leftover installers, large old files and build folders, and moves only what you review to the Trash. Homebrew items and the uv cache are the two exceptions, because their own tools remove them and you cannot put them back | Rust |
 | [CUPS webui](https://github.com/dominicferri/cups-web-interface) | macOS 27 removed the CUPS web page at localhost:631, the place to manage printers and print queues in a browser. This is PaperCut's open-source replacement, packaged for the Mac. It is an unofficial packaging, not published or supported by PaperCut | Go, TypeScript |
 
 These came out of the same work and are private, so they have no links.
@@ -31,7 +31,7 @@ These repositories are private, so the tables have no links.
 
 | Systems and security tools | What it does | Built with |
 |---|---|---|
-| VeloVM | VM manager for Apple Silicon with three engines behind one library. It runs no background daemons and has a native app | Rust, Swift |
+| Rustoraptor | VM manager for Apple Silicon with three engines behind one library. It runs no background daemons and has a native app | Rust, Swift |
 | IP Intel | Checks an address against 14 threat-intelligence sources and gives one verdict. A source that fails is never counted as clean | Rust |
 | MetaScope | File metadata and forensic inspection in a terminal UI and a native app. Everything stays on the machine | Rust |
 | nab | Wi-Fi and home network diagnostics in a terminal UI | Rust |
@@ -43,8 +43,8 @@ The first three rows below are my work on a teaching cyber range.
 |---|---|---|
 | Malware Analysis Lab | Three blue-team labs, run in order. Each one has a replica of a real campaign under fake names, a fixed evidence set and a scored grader. The last lab has no attacker at all, so students judge the alert tools instead | Python, Sigma, YARA |
 | Student lab kits | Scripts that give each student in a course a VM of their own, with accounts and a WireGuard peer. The exfiltration lab runs one shared instructor C2 and a firewall-isolated Windows victim for each student | Shell, Python, Proxmox VE |
-| Range operator tools | Eight Rust tools that log logins and WireGuard sessions, check the HAProxy and Docker setups, mail each Wazuh alert and run a daily CVE scan. The set also has the VPN gateway manager and a generator for the topology docs | Rust, Python, Wazuh, Zabbix |
-| AHR honeypot | A honeypot built as a believable healthcare software company. It studies how real attackers move through it, and how AI agents decide whether a website's own text lets them test it. Visitor input never reaches a real shell | TypeScript, Python, PostgreSQL |
+| Range operator tools | Nine Rust tools that log logins and WireGuard sessions, check the HAProxy and Docker setups, mail each Wazuh alert and run a daily CVE scan. The set also has the VPN gateway manager and a generator for the topology docs | Rust, Python, Wazuh, Zabbix |
+| Cyber Research Project | Studies how real attackers move through a system, and how AI agents decide whether a website's own text lets them test it. Visitor input never reaches a real shell | TypeScript, Python, PostgreSQL |
 
 ## AI agent engineering
 
@@ -73,7 +73,7 @@ These repositories are private too, so the table has no links.
 | Agent Wrangler | Desktop app that runs several coding agents at once, each in its own folder. Every permission request lands in one inbox, and each agent can get a token or dollar budget | TypeScript, Claude Agent SDK, Codex CLI |
 | orange-mcp | MCP server that gives agents seven bounded analytics tools with provenance files. A Rust server owns the protocol and the limits, and a short-lived Python worker does the statistics | Rust, Python, Orange |
 | Nucifraga | Shared memory MCP server for coding agents. Several agents read and write one store, so what one agent learns carries to the next and across sessions | Rust |
-| Multi-model broadcast | Sends one prompt to 16 models from 6 providers in parallel, each with its own timeout. The answers land side by side in one file | Shell |
+| Multi-model broadcast | Sends one prompt to 17 models from 6 providers in parallel, each with its own timeout. The answers land side by side in one file | Shell |
 | UI-Test-Mac | Runs a program on a terminal that no window shows and sends it a script of steps. It captures the screen as an image, as text and as data | Rust |
 | token-vault | GPG vault for API keys that unlocks with Touch ID or the Mac password. When an agent needs a key and the vault is locked, I get the unlock popup | Rust, shell, GPG |
 | docrag | Turns PDFs, Office files and images into Markdown and JSON and checks every page on its own. It indexes the result for cited retrieval on the local machine | Python, Docling, LanceDB |
